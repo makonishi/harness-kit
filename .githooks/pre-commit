@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+
+# harness-kit:start
+python3 "$(git rev-parse --show-toplevel)/.harness/harness.py" check pre-commit || exit $?
+# harness-kit:end

@@ -1,0 +1,10 @@
+{
+  "kit_version": "0.1.0",
+  "config_version": 1,
+  "platforms": [
+    "claude",
+    "codex"
+  ],
+  "managed_runtime": ".harness/harness.py",
+  "git_hooks_path": ".githooks"
+}
